@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# The box's git email stays out of this repo, which is public. Work it out from
-# the box instead: the account name, at the domain of the identity gvm sets up.
+# Per-box git identity: the account name, at the domain of the identity gvm
+# sets up.
 set -euo pipefail
 
 domain="$(git config --file "$HOME/.config/git/config" user.email 2>/dev/null | sed 's/.*@//')"

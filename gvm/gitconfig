@@ -1,7 +1,7 @@
 # Box-only: git as Ed over https, authenticated by gh's GH_TOKEN.
 [user]
 	name = Ed Salkeld
-# The email is written here by provision.d/25-git-identity.
+# Per-box settings, written by provision.d/25-git-identity.
 [include]
 	path = ~/.gitconfig.local
 [credential "https://github.com"]
