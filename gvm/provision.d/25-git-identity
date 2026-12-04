@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Per-box git identity: the account name, at the domain of the identity gvm
+# sets up.
+set -euo pipefail
+
+domain="$(git config --file "$HOME/.config/git/config" user.email 2>/dev/null | sed 's/.*@//')"
+if [ -z "$domain" ]; then
+	echo "git-identity: no gvm git email to take a domain from, left as is" >&2
+	exit 0
+fi
+git config --file "$HOME/.gitconfig.local" user.email "${USER%.guest}@$domain"
