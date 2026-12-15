@@ -28,7 +28,7 @@ gh pr create --draft --title "<title>" --body "<description>" --assignee sergent
    pushed. On any other owner (e.g. Ed's personal `EdwardSalkeld` repos),
    leave out `--assignee`: Longtarin doesn't review there.
 
-6. Watch the PR for review comments and address them when they arrive, without
+6. On `brightnetwork` repos only, watch the PR for review comments and address them when they arrive, without
    waiting to be asked (see "Address review comments" in CLAUDE.md).
 
 Return the PR URL when done.
